@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f0f4f8; /* Un gris azulado muy suave */
+    color: #333;
+}
+
+header {
+    background-color: #4a90e2; /* Un azul vibrante */
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.main-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #337ab7;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Estilos específicos para la página de juegos */
+.game-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.game-card {
+    text-align: center;
+}
+
+.game-card h3 {
+    color: #4a90e2;
+}
+
+.game-card button {
+    background-color: #5cb85c; /* Un verde amigable */
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.game-card button:hover {
+    background-color: #4cae4c;
+}
+
+/* Estilos para la página de cursos (videos) */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.video-container {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.video-container h3 {
+    font-size: 1.1rem;
+    margin-top: 0;
+    color: #333;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #333;
+    color: #fff;
+    margin-top: 50px;
+}
+
+/* Estilos adicionales para los juegos */
+.memo-grid {
+    display: grid;
+    /* Define una cuadrícula de 6 columnas para un diseño más limpio */
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: center; /* Centra la cuadrícula */
+}
+
+.memo-card {
+    /* Ajusta el tamaño de las cartas para que quepan bien en la cuadrícula */
+    width: 80px; 
+    height: 80px;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    border: 2px solid #ccc;
+    position: relative;
+    margin: auto; /* Asegura que cada carta esté centrada en su celda */
+}
+
+/* Mantén el resto de los estilos del Memo Test y el Ahorcado tal como están */
+
+.memo-card img {
+    max-width: 90%;
+    max-height: 90%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.memo-card.flipped {
+    background-color: #fff;
+    transform: rotateY(180deg);
+}
+
+.memo-card.flipped img {
+    opacity: 1;
+}
+
+.memo-card.matched {
+    background-color: #d4edda;
+    cursor: default;
+}
+
+.game-message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 1.2rem;
+}
+
+#hangman-game {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.word-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.word-letter {
+    font-size: 2rem;
+    font-weight: bold;
+    border-bottom: 3px solid #333;
+    width: 40px;
+    text-align: center;
+}
+
+.hang-image {
+    height: 200px;
+    background-image: url('assets/images/hangman/0.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.keyboard {
+    margin-top: 20px;
+}
+
+.keyboard button {
+    font-size: 1rem;
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    border-radius: 5px;
+}
+
+.keyboard button.disabled {
+    background-color: #e0e0e0;
+    cursor: not-allowed;
+}
+
+#reset-hangman {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #4a90e2;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: none;
+}
+
+
+
+
+
+.word-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.word-letter {
+    /* Define el tamaño y el borde de cada espacio para la seña */
+    width: 60px; /* Ancho del espacio de la seña */
+    height: 60px; /* Alto del espacio de la seña */
+    border-bottom: 3px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 5px;
+}
+
+.word-letter img {
+    /* Asegura que la imagen de la seña ocupe el espacio */
+    max-width: 100%;
+    max-height: 100%;
+    transition: opacity 0.3s ease; /* Añade una transición suave */
+}

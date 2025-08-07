@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos - LSA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="juegos.html">Juegos</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="game-grid">
+    <div class="card game-card">
+        <h3>Memo Test</h3>
+        <p>Encuentra los pares de señas y sus letras correspondientes. ¡Entrena tu memoria!</p>
+        <div id="memo-game" class="memo-grid"></div>
+        <p class="game-message" id="memo-message"></p>
+    </div>
+    
+    <div class="card game-card">
+        <h3>El Ahorcado</h3>
+        <p>Adivina la palabra oculta, seña por seña. ¡Adivina antes de que sea tarde!</p>
+        <div id="hangman-game">
+            <div class="word-container" id="word-container"></div>
+            <div class="hang-image" id="hang-image"></div>
+            <div class="keyboard" id="keyboard"></div>
+            <p class="game-message" id="hangman-message"></p>
+            <button id="reset-hangman">Reiniciar</button>
+        </div>
+    </div>
+</div>
+
+    <footer>
+        <p>&copy; 2025 Manos Que Hablan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
